@@ -1,1 +1,19 @@
-
+{
+    "badges":[
+        {
+            "text":"Clown",
+            "icon":"https://codeberg.org/0simp/FluxerBadgesBackend/raw/branch/main/icons/clown.png",
+            "users":["1504532190205152631"]
+        },
+        {
+            "text":"Active Developer",
+            "icon":"https://codeberg.org/0simp/FluxerBadgesBackend/raw/branch/main/icons/active_developer.png",
+            "users":["1472192395842850839","1474984364647252017"]
+        },
+        {
+            "text":"Plugin creator",
+            "icon":"https://codeberg.org/0simp/FluxerBadgesBackend/raw/branch/main/icons/crown.svg",
+            "users":["1472192395842850839"]
+        }
+    ]
+}
